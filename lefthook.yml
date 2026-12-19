@@ -1,4 +1,10 @@
 # Lefthook configuration. Each git hook delegates to its entry script under scripts/<hook>/.
+colors: false
+no_tty: true
+output:
+  - summary
+  - failure
+
 pre-commit:
   commands:
     airup-pre-commit:
